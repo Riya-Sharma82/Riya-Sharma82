@@ -13,7 +13,7 @@ Resume-to-job matching with an explainable five-part scoring engine: MPNet sente
 **[LLM Eval Harness](https://github.com/Riya-Sharma82/llm-eval-harness)**
 Concurrent LLM evaluation: five scoring strategies, regression detection, Redis-backed caching, and p50/p95 latency and cost metrics. Python asyncio, FastAPI, PostgreSQL.
 
-**[Svasya](https://github.com/Riya-Sharma82/Svaysa)**
+**[Svasya](https://github.com/Riya-Sharma82/Svasya)**
 Android health and wellness app in Kotlin: Compose UI, MVVM with Hilt, and Room offline-first storage.
 
 ### Elsewhere
